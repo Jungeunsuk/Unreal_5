@@ -1,0 +1,8 @@
+{
+	"SourceFiles": [
+		"C:\\GitStudy\\Unreal_5\\Source\\Unreal_5\\Unreal_5.Build.cs",
+		"C:\\GitStudy\\Unreal_5\\Source\\Unreal_5.Target.cs",
+		"C:\\GitStudy\\Unreal_5\\Source\\Unreal_5Editor.Target.cs"
+	],
+	"EngineVersion": "5.5.4"
+}
