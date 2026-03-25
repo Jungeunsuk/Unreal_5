@@ -10,25 +10,19 @@ UCLASS()
 class UNREAL_5_API ARandomMoverActor : public AActor
 {
 	GENERATED_BODY()
-
 public:
 	ARandomMoverActor();
 
 protected:
 	virtual void BeginPlay() override;
 
-public:
-	virtual void Tick(float DeltaTime) override;
-
 private:
-	void Move(float Distance);
-	void Turn(float Angle);
-	void PrintCurrentLocation();
+	// 현재 좌표 저장
+	FVector CurrentPos;
 
-private:
-	UPROPERTY(EditAnywhere, Category = "Move")
-	float MoveDistance = 100.0f;
+	// 이동 로직 함수
+	void Move();
 
-	UPROPERTY(EditAnywhere, Category = "Move")
-	float TurnAngle = 90.0f;
+	// 회전 로직 함수
+	int32 Turn();
 };

@@ -32,31 +32,13 @@ struct Z_Construct_UClass_ARandomMoverActor_Statics
 		{ "IncludePath", "RandomMoverActor.h" },
 		{ "ModuleRelativePath", "RandomMoverActor.h" },
 	};
-	static constexpr UECodeGen_Private::FMetaDataPairParam NewProp_MoveDistance_MetaData[] = {
-		{ "Category", "Move" },
-		{ "ModuleRelativePath", "RandomMoverActor.h" },
-	};
-	static constexpr UECodeGen_Private::FMetaDataPairParam NewProp_TurnAngle_MetaData[] = {
-		{ "Category", "Move" },
-		{ "ModuleRelativePath", "RandomMoverActor.h" },
-	};
 #endif // WITH_METADATA
-	static const UECodeGen_Private::FFloatPropertyParams NewProp_MoveDistance;
-	static const UECodeGen_Private::FFloatPropertyParams NewProp_TurnAngle;
-	static const UECodeGen_Private::FPropertyParamsBase* const PropPointers[];
 	static UObject* (*const DependentSingletons[])();
 	static constexpr FCppClassTypeInfoStatic StaticCppClassTypeInfo = {
 		TCppClassTypeTraits<ARandomMoverActor>::IsAbstract,
 	};
 	static const UECodeGen_Private::FClassParams ClassParams;
 };
-const UECodeGen_Private::FFloatPropertyParams Z_Construct_UClass_ARandomMoverActor_Statics::NewProp_MoveDistance = { "MoveDistance", nullptr, (EPropertyFlags)0x0040000000000001, UECodeGen_Private::EPropertyGenFlags::Float, RF_Public|RF_Transient|RF_MarkAsNative, nullptr, nullptr, 1, STRUCT_OFFSET(ARandomMoverActor, MoveDistance), METADATA_PARAMS(UE_ARRAY_COUNT(NewProp_MoveDistance_MetaData), NewProp_MoveDistance_MetaData) };
-const UECodeGen_Private::FFloatPropertyParams Z_Construct_UClass_ARandomMoverActor_Statics::NewProp_TurnAngle = { "TurnAngle", nullptr, (EPropertyFlags)0x0040000000000001, UECodeGen_Private::EPropertyGenFlags::Float, RF_Public|RF_Transient|RF_MarkAsNative, nullptr, nullptr, 1, STRUCT_OFFSET(ARandomMoverActor, TurnAngle), METADATA_PARAMS(UE_ARRAY_COUNT(NewProp_TurnAngle_MetaData), NewProp_TurnAngle_MetaData) };
-const UECodeGen_Private::FPropertyParamsBase* const Z_Construct_UClass_ARandomMoverActor_Statics::PropPointers[] = {
-	(const UECodeGen_Private::FPropertyParamsBase*)&Z_Construct_UClass_ARandomMoverActor_Statics::NewProp_MoveDistance,
-	(const UECodeGen_Private::FPropertyParamsBase*)&Z_Construct_UClass_ARandomMoverActor_Statics::NewProp_TurnAngle,
-};
-static_assert(UE_ARRAY_COUNT(Z_Construct_UClass_ARandomMoverActor_Statics::PropPointers) < 2048);
 UObject* (*const Z_Construct_UClass_ARandomMoverActor_Statics::DependentSingletons[])() = {
 	(UObject* (*)())Z_Construct_UClass_AActor,
 	(UObject* (*)())Z_Construct_UPackage__Script_Unreal_5,
@@ -68,11 +50,11 @@ const UECodeGen_Private::FClassParams Z_Construct_UClass_ARandomMoverActor_Stati
 	&StaticCppClassTypeInfo,
 	DependentSingletons,
 	nullptr,
-	Z_Construct_UClass_ARandomMoverActor_Statics::PropPointers,
+	nullptr,
 	nullptr,
 	UE_ARRAY_COUNT(DependentSingletons),
 	0,
-	UE_ARRAY_COUNT(Z_Construct_UClass_ARandomMoverActor_Statics::PropPointers),
+	0,
 	0,
 	0x009000A4u,
 	METADATA_PARAMS(UE_ARRAY_COUNT(Z_Construct_UClass_ARandomMoverActor_Statics::Class_MetaDataParams), Z_Construct_UClass_ARandomMoverActor_Statics::Class_MetaDataParams)
@@ -97,10 +79,10 @@ ARandomMoverActor::~ARandomMoverActor() {}
 struct Z_CompiledInDeferFile_FID_GitStudy_Unreal_5_Source_Unreal_5_RandomMoverActor_h_Statics
 {
 	static constexpr FClassRegisterCompiledInInfo ClassInfo[] = {
-		{ Z_Construct_UClass_ARandomMoverActor, ARandomMoverActor::StaticClass, TEXT("ARandomMoverActor"), &Z_Registration_Info_UClass_ARandomMoverActor, CONSTRUCT_RELOAD_VERSION_INFO(FClassReloadVersionInfo, sizeof(ARandomMoverActor), 1974127968U) },
+		{ Z_Construct_UClass_ARandomMoverActor, ARandomMoverActor::StaticClass, TEXT("ARandomMoverActor"), &Z_Registration_Info_UClass_ARandomMoverActor, CONSTRUCT_RELOAD_VERSION_INFO(FClassReloadVersionInfo, sizeof(ARandomMoverActor), 1589032235U) },
 	};
 };
-static FRegisterCompiledInInfo Z_CompiledInDeferFile_FID_GitStudy_Unreal_5_Source_Unreal_5_RandomMoverActor_h_2482060225(TEXT("/Script/Unreal_5"),
+static FRegisterCompiledInInfo Z_CompiledInDeferFile_FID_GitStudy_Unreal_5_Source_Unreal_5_RandomMoverActor_h_4167501920(TEXT("/Script/Unreal_5"),
 	Z_CompiledInDeferFile_FID_GitStudy_Unreal_5_Source_Unreal_5_RandomMoverActor_h_Statics::ClassInfo, UE_ARRAY_COUNT(Z_CompiledInDeferFile_FID_GitStudy_Unreal_5_Source_Unreal_5_RandomMoverActor_h_Statics::ClassInfo),
 	nullptr, 0,
 	nullptr, 0);
